@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>shop</title>
+    <link rel="stylesheet" href="./style/shop.css">
+</head>
+<body>
+
+     <nav class="nav-home">
+        <h2>BOOkStore</h2>
+        <div>
+            <a href="./index.html" target="_parent"> HOME</a>
+            <a href="./index2.html" target="_blank">SHOP</a>
+          <a href="./cart.html" target="_blank">CART</a>
+            <a href="./index3.html" target="_blank">SIGN UP</a>
+           
+        </div>
+    </nav>
+
+ <div class="container">
+    <h1> BOOKSTORE</h1>
+
+    <!-- خانة البحث -->
+    <input type="text" id="search" placeholder=" search for book" />
+
+    <!-- الكتب -->
+    <div class="row">
+      <div class="card">
+        <img src="img/around.jpg" alt="book1">
+        <h3 class="title">around th world</h3>
+      <p > <b>Price: 100<span style="color: goldenrod;">$</span></b></p>
+        <button class="fav-btn"> best</button><br>
+ <button onclick="addToCart({name:' around the world', price:100, image:'img/around.jpg'})" class="best-btn">
+  Add to Cart
+</button>
+      </div>
+
+      <div class="card">
+        <img src="img/atommic.jpg" alt="book1">
+        <h3 class="title">health</h3>
+      <p > <b>Price: 150<span style="color: goldenrod;">$</span></b></p>
+           <button class="fav-btn"> best</button><br>
+       <button onclick="addToCart({name:' heatlth', price:150, image:'img/health.jpg'})" class="best-btn">
+  Add to Cart
+</button>
+      </div>
+
+      <div class="card">
+        <img src="img/brain.jpg" alt="book1">
+        <h3 class="title">island</h3>
+         <p > <b>Price: 150<span style="color: goldenrod;">$</span></b></p>
+           <button class="fav-btn"> best</button><br>
+             <button onclick="addToCart({name:' island', price:150 , image:'img/brain.jpg'})" class="best-btn">
+  Add to Cart
+</button>
+      </div>
+
+      <div class="card">
+        <img src="img/habits.jpg" alt="book1">
+        <h3 class="title"> habits</h3>
+         <p > <b>Price: 250<span style="color: goldenrod;">$</span></b></p>
+             <button class="fav-btn"> best</button><br>
+           <button onclick="addToCart({name:' habits', price:250, image:'img/habits.jpg'})" class="best-btn">
+  Add to Cart
+</button>
+      </div>
+      
+
+
+      <div class="card">
+        <img src="img/health.jpg" alt="book2">
+        <h3 class="title">atomic</h3>
+   <p > <b>Price: 100<span style="color: goldenrod;">$</span></b></p>
+        <button class="fav-btn"> best</button><br>
+       <button onclick="addToCart({name:' atomic', price:100, image:'img/atommic.jpg'})" class="best-btn">
+  Add to Cart
+</button>
+      </div>
+
+      <div class="card">
+        <img src="./img/seven habits.jpg" alt="book3">
+        <h3 class="title">thinking</h3>
+  <p > <b>Price: 100<span style="color: goldenrod;">$</span></b></p>
+          <button class="fav-btn"> best</button><br>
+         <button onclick="addToCart({name:' thinking', price:100, image:'img/seven habits.jpg'})" class="best-btn">
+  Add to Cart
+</button>
+      </div>
+
+      <div class="card">
+        <img src="./img/strong habit.jpg" alt="book4">
+        <h3 class="title">book</h3>
+    <p > <b>Price: 200<span style="color: goldenrod;">$</span></b></p>
+             <button class="fav-btn"> best</button><br>
+       <button onclick="addToCart({name:' book', price:200, image:'img/strong habit.jpg'})" class="best-btn">
+  Add to Cart
+</button>
+      </div>
+
+      <div class="card">
+        <img src="./img/think.jpg" alt="book5">
+        <h3 class="title">good</h3>
+          <p > <b>Price: 200<span style="color: goldenrod;">$</span></b></p>
+            <button class="fav-btn"> best</button><br>
+       <button onclick="addToCart({name:' good think', price:200, image:'img/think.jpg'})" class="best-btn">
+  Add to Cart
+</button>
+      </div>
+      <div class="card">
+        <img src="./img/tresure.jpg" alt="book5">
+        <h3 class="title">about search</h3>
+      <p > <b>Price: 100<span style="color: goldenrod;">$</span></b></p>
+             <button class="fav-btn"> best</button><br>
+           <button onclick="addToCart({name:'about search', price:100, image:'img/tresure.jpg'})" class="best-btn">
+  Add to Cart
+</button>
+      </div>
+      <div class="card">
+        <img src="img/atommic.jpg" alt="book1">
+        <h3 class="title">health</h3>
+      <p > <b>Price: 150<span style="color: goldenrod;">$</span></b></p>
+           <button class="fav-btn"> best</button><br>
+       <button onclick="addToCart({name:' heatlth', price:150, image:'img/health.jpg'})" class="best-btn">
+  Add to Cart
+</button>
+      </div>
+         <div class="card">
+        <img src="img/atommic.jpg" alt="book1">
+        <h3 class="title">health</h3>
+      <p > <b>Price: 150<span style="color: goldenrod;">$</span></b></p>
+           <button class="fav-btn"> best</button><br>
+       <button onclick="addToCart({name:' heatlth', price:150, image:'img/health.jpg'})" class="best-btn">
+  Add to Cart
+</button>
+      </div>
+      
+      <div class="card">
+        <img src="./img/strong habit.jpg" alt="book4">
+        <h3 class="title">book</h3>
+    <p > <b>Price: 200<span style="color: goldenrod;">$</span></b></p>
+             <button class="fav-btn"> best</button><br>
+       <button onclick="addToCart({name:' book', price:200, image:'img/strong habit.jpg'})" class="best-btn">
+  Add to Cart
+</button>
+      </div>
+    </div>
+
+
+    <div id="message" class="message"> تم إضافة الكتاب إلى المفضلة</div>
+  </div>
+<script src="./js/shop.js"></script>    
+</body>
+</html>
